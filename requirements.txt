@@ -1,0 +1,11 @@
+aiogram>=3.7,<4
+asyncpg>=0.29
+redis>=5.0
+arq>=0.26
+aiofiles>=23.2
+aiohttp>=3.9
+python-dotenv>=1.0
+yt-dlp>=2024.8.6
+pydantic-settings>=2.0
+structlog>=24.1
+prometheus-client>=0.20
